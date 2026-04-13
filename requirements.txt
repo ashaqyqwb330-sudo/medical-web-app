@@ -1,0 +1,5 @@
+deepseek
+python-dotenv
+PyMuPDF
+Pillow
+requests
